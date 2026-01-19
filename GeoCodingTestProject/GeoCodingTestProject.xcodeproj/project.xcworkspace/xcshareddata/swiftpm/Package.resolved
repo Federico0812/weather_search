@@ -1,0 +1,15 @@
+{
+  "originHash" : "a09e512fd93ecf50ced11f185af00f900e75e70539a8463d6dd17827f78a5fd9",
+  "pins" : [
+    {
+      "identity" : "corenetworking",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:mdb1/CoreNetworking.git",
+      "state" : {
+        "revision" : "0c45531109c64043fa91ef41929a39b071e7784e",
+        "version" : "0.1.1"
+      }
+    }
+  ],
+  "version" : 3
+}
